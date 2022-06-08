@@ -1,0 +1,1 @@
+[ The choice of vocoder (WaveRNN vs WaveGlow) #82 ](https://github.com/CorentinJ/Real-Time-Voice-Cloning/issues/82)
